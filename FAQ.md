@@ -10,7 +10,7 @@
 > With the Consecration mod they are way harder to kill unless they are burning or you're using Smite or Fire Aspect.
 
 ### How to enter the Nether (or other dimensions) in 3rd edition?
-> The Nether, Twilight, and End dimensions are locked until certain bosses are slain._ _Look around at the main quest line and find the bosses which have a reward called "Dimension lock break". Claiming that reward will cause one dimension to become available to the player.  
+> The Nether, Twilight, and End dimensions are locked until certain bosses are slain. Look around at the main quest line and find the bosses which have a reward called "Dimension lock break". Claiming that reward will cause one dimension to become available to the player.  
 The Bellringer unlocks the Nether.  
 The Swampjaw unlocks the Twilight.  
 The Wither unlocks the End.
