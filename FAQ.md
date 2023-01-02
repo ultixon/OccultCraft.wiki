@@ -7,9 +7,9 @@
 > Make sure you use the correct java version! OccultCraft 3rd edition requires java 8 while 5th - java 17.
 
 ### How to kill undead mobs in 3rd edition?
-> With the consecration mod they are way harder to kill unless they are burning or you're using Smite or Fire Aspect.
+> With the Consecration mod they are way harder to kill unless they are burning or you're using Smite or Fire Aspect.
 
-### How to enter the nether (or other dimensions) in 3rd edition?
+### How to enter the Nether (or other dimensions) in 3rd edition?
 > The Nether, Twilight, and End dimensions are locked until certain bosses are slain._ _Look around at the main quest line and find the bosses which have a reward called "Dimension lock break". Claiming that reward will cause one dimension to become available to the player.  
 The Bellringer unlocks the Nether.  
 The Swampjaw unlocks the Twilight.  
