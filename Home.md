@@ -1,4 +1,4 @@
-Welcome to the OccultCraft wiki!
+Welcome to the [OccultCraft](https://www.curseforge.com/minecraft/modpacks/occultcraft) wiki!
 
 It will be updated when time allows
 
